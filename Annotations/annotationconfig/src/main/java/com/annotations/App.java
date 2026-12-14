@@ -1,26 +1,30 @@
+
 package com.annotations;
 
-import org.springframework.context.AnnotationConfigApplicationContext;
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 
-/**
- * Hello world!
- *
- */
 public class App {
     public static void main(String[] args) {
+
         AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(beansConfiguration.class);
-        AnnotationConfigApplicationContext context1 = new AnnotationConfigApplicationContext(beansConfiguration.class,
-                springConfiguration.class);
 
-        Student student = context.getBean(Student);
-        System.out.print(student);
+        AnnotationConfigApplicationContext context1 = new AnnotationConfigApplicationContext(
+                beansConfiguration.class,
+                SpringConfiguration.class);
 
-        Student student1 = context.getBean(Student);
-        System.out.print(student1);
+        Student student = context.getBean(Student.class);
+        System.out.println(student);
 
-        Product product = context1.getBean(Product);
-        System.out.print(product);
-        Product product1 = context1.getBean(Product);
-        System.out.print(product1);
+        Student student1 = context.getBean(Student.class);
+        System.out.println(student1);
+
+        Product product = context1.getBean(Product.class);
+        System.out.println(product);
+
+        Product product1 = context1.getBean(Product.class);
+        System.out.println(product1);
+
+        context.close();
+        context1.close();
     }
 }
