@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Auto Wiring Concepts : So the beans id of product and property name of order must be same
+    by using autowiring = byName -->
+    <!-- Autowiring means reducing the manuall work to inject one object to another object -->
+
+    <bean id="product"
+        class="com.springautowiring.Product">
+
+        <property name="productName" value="HP Laptop" />
+        <property name="price" value="50000.00" />
+
+    </bean>
+
+    <!-- Order Bean with ByName Autowiring -->
+    <bean id="order"
+        class="com.springautowiring.Order"
+        autowire="byName">
+
+        <property name="noOfOrders" value="3434" />
+
+    </bean>
+
+</beans>

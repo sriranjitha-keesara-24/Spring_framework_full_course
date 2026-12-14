@@ -1,0 +1,4 @@
+com\jdbcdatamodule\Student.class
+com\jdbcdatamodule\App.class
+com\jdbcdatamodule\DBConfiguration.class
+com\jdbcdatamodule\SudentDbConnection.class

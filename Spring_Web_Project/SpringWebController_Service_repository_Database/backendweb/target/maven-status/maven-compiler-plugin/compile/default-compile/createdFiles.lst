@@ -1,0 +1,9 @@
+com\totalApplication\SpringWebIntitilizer.class
+com\totalApplication\SpringJpaConfiguration.class
+com\totalApplication\User.class
+com\totalApplication\UserRegisterRequest.class
+com\totalApplication\UserController.class
+com\totalApplication\UserRepository.class
+com\totalApplication\MvcConfiguration.class
+com\totalApplication\UserRegisterResponse.class
+com\totalApplication\UserService.class

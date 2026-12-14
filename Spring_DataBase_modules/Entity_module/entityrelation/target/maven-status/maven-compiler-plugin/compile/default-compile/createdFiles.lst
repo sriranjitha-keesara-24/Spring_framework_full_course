@@ -1,0 +1,5 @@
+com\entity\FlipkartOrderRepository.class
+com\entity\OrderDbOperation.class
+com\entity\App.class
+com\entity\FlipkartOrder.class
+com\entity\FlipkartConfiguration.class

@@ -1,0 +1,5 @@
+com\servicelayer\SpringWebIntilizer.class
+com\servicelayer\UserService.class
+com\servicelayer\UserController.class
+com\servicelayer\MvcConfiguration.class
+com\servicelayer\UserRegisterRequest.class

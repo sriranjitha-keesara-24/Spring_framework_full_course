@@ -1,0 +1,5 @@
+com\nativesql\App.class
+com\nativesql\Patient.class
+com\nativesql\PatientNativeRepositoty.class
+com\nativesql\PatientNativeConfiguration.class
+com\nativesql\PatientNativeDbOperations.class

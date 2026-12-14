@@ -1,0 +1,4 @@
+com\webapplication\MvcConfiguration.class
+com\webapplication\UserController.class
+com\webapplication\SpringWebIntilizer.class
+com\webapplication\UserRegisterRequest.class

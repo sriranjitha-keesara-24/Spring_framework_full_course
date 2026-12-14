@@ -1,0 +1,25 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Creating the Object for the Product class -->
+    <bean id="product" class="com.constructor.Product">
+
+        <!-- Use the Constructor args to provide the details for the object -->
+        <constructor-arg name="productName" value="Laptop"></constructor-arg>
+
+        <!-- I am getting this error when i create the only one argument instead of creating 3
+        arguments -->
+
+
+        <!-- [ERROR] Failed to execute goal org.codehaus.mojo:exec-maven-plugin:3.6.4:java
+        (default-cli) on project constructor_inject: An exception occurred while executing the Java
+        class. Error creating bean with name 'product' defined in class path resource
+        [constructorbean.xml]: Unsatisfied dependency expressed through constructor parameter 1:
+        Ambiguous argument values for parameter of type [java.lang.String] - did you specify the
+        correct bean references as arguments? -> [Help 1]-->
+
+        <constructor-arg name="productID" value="3454565"></constructor-arg>
+        <constructor-arg name="price" value="50000"></constructor-arg>
+    </bean>
+</beans>

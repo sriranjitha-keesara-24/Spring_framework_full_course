@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- inject the one class object to another class -->
+    <!-- Injecting Address class to Employee class.. So without Address class Employee class
+    execution is not possible. So first create the Address class -->
+
+    <!-- Creating the Address class Data -->
+    <bean id="address1" class="com.injectclasses.Address">
+        <property name="village" value="Narayanapuram"></property>
+        <property name="city" value="kallur"></property>
+        <property name="state" value="Telangana"></property>
+        <property name="country" value="india"></property>
+        <property name="pinCode" value="507209"></property>
+    </bean>
+
+    <!-- Creating the Student class Data -->
+
+    <bean id="student" class="com.injectclasses.Student">
+        <property name="studentName" value="Honey"></property>
+        <property name="studentId" value="57"></property>
+        <property name="studentAge" value="12"></property>
+        <property name="address" ref="address1"></property>
+    </bean>
+
+</beans>

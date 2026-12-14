@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Product Bean: Constructor Injection -->
+    <bean id="product" class="com.beanwiring.Product">
+        <constructor-arg value="123" />
+        <constructor-arg value="Laptop" />
+    </bean>
+
+    <!-- Order Bean: Setter Injection -->
+    <bean id="order" class="com.beanwiring.Order">
+        <property name="orderId" value="3434" />
+        <property name="orderValue" value="50000.00" />
+        <property name="product" ref="product" />
+    </bean>
+
+    <!-- OrderManagement Bean: Setter Injection -->
+    <bean id="orderManagement" class="com.beanwiring.OrderManagement">
+        <property name="noOfOrders" value="3" />
+        <property name="totalAmount" value="60000.00" />
+        <property name="order" ref="order" />
+    </bean>
+
+</beans>

@@ -1,0 +1,9 @@
+com\pathvariable\SwiggyOrderService.class
+com\pathvariable\OrderSwiggyRepository.class
+com\pathvariable\SwiggyOrders.class
+com\pathvariable\SwiggyJpaConfiguration.class
+com\pathvariable\SwiggyOrderController.class
+com\pathvariable\UserOrderResponse.class
+com\pathvariable\MvcConfiguration.class
+com\pathvariable\SpringWebIntilizer.class
+com\pathvariable\UserOrderRequest.class

@@ -1,0 +1,5 @@
+com\patient\Patient.class
+com\patient\PatientRepository.class
+com\patient\PatientConfiguration.class
+com\patient\App.class
+com\patient\PatientOperations.class
